@@ -262,10 +262,10 @@ function addPullRequestCommitCopyShortcuts() {
 
 const REVIEWERS = [
   "arclien",
-  "Beomjun",
+  "benjamin-grepp",
   "bobyunki",
   "datalater",
-  "ghyeon0",
+  "ethan-grepp",
   "theo-song",
 ];
 function addFillPullRequestTemplateShortcuts() {
