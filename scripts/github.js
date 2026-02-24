@@ -8,12 +8,12 @@
 
     ctx.injectStyles();
 
-    ctx.addAutoRefreshEvent();
-    ctx.addNotificationFilters();
+    // ctx.addAutoRefreshEvent();
+    // ctx.addNotificationFilters();
 
-    ctx.addCommentShortcutsInIssue();
-    ctx.addCommentShortcutsInPr();
-    ctx.addShortcutsInPr();
+    // ctx.addCommentShortcutsInIssue();
+    // ctx.addCommentShortcutsInPr();
+    // ctx.addShortcutsInPr();
     ctx.addPrCommitLinksAutoEmbed();
   }
 
