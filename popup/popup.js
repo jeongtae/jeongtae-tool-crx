@@ -14,6 +14,11 @@ function initI18n() {
 
 document.addEventListener("DOMContentLoaded", initI18n);
 
+document.getElementById("open-settings").addEventListener("click", () => {
+  chrome.tabs.create({ url: chrome.runtime.getURL("settings/settings.html") });
+  window.close();
+});
+
 document.getElementById("open-popup").addEventListener("click", async () => {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
 
@@ -28,14 +33,4 @@ document.getElementById("open-popup").addEventListener("click", async () => {
     window.close();
   }
 });
-document
-  .getElementById("open-qa-scenario")
-  .addEventListener("click", async () => {
-    chrome.windows.create({
-      url: chrome.runtime.getURL("qa-scenario/index.html"),
-      type: "popup",
-      width: 1400,
-      height: 900,
-    });
-    window.close();
-  });
+
